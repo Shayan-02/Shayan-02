@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/profile-banner-v2.webp" alt="Shayan Shahbazi — Software Engineer, Full-Stack Developer and Programming Instructor; M.Sc. in Computer Engineering, Software" width="100%" />
+  <img src="./assets/profile-banner-v3.webp" alt="Shayan Shahbazi — Software Engineer, Full-Stack Developer and Programming Instructor; M.Sc. in Computer Engineering, Software" width="100%" />
   <br/><br/>
-  <a href="https://shayan-02.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-0B2234?style=for-the-badge&logo=googlechrome&logoColor=72E4D7" alt="Personal portfolio" /></a>
+  <a href="https://shayan-02.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-5341AB?style=for-the-badge&logo=googlechrome&logoColor=FFFFFF" alt="Personal portfolio" /></a>
   <a href="https://www.linkedin.com/in/shahbazea/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://github.com/Shayan-02?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
 </div>
@@ -39,53 +39,17 @@ I combine technical foundations, practical development and project-based educati
 
 ## Technology stack
 
-<table>
-<tr>
-<td width="24%" valign="top"><b>Languages</b></td>
-<td>
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-<img src="https://img.shields.io/badge/Rust-101010?style=flat-square&logo=rust&logoColor=white" alt="Rust"/>
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go"/>
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/>
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
-<img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart"/>
-<img src="https://img.shields.io/badge/SQL-475569?style=flat-square" alt="SQL"/>
-</td>
-</tr>
-<tr>
-<td valign="top"><b>Frontend & mobile</b></td>
-<td>
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/>
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white" alt="CSS3"/>
-<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
-<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
-<img src="https://img.shields.io/badge/Tailwind_CSS-067C7F?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS"/>
-<img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" alt="Bootstrap"/>
-<img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter"/>
-</td>
-</tr>
-<tr>
-<td valign="top"><b>Backend & data</b></td>
-<td>
-<img src="https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white" alt="Django"/>
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-<img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/>
-<img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" alt="WordPress"/>
-</td>
-</tr>
-<tr>
-<td valign="top"><b>Development & deployment</b></td>
-<td>
-<img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-<img src="https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=FCC624" alt="Linux"/>
-<img src="https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white" alt="cPanel"/>
-<img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-</td>
-</tr>
-</table>
+<img src="./assets/tech-stack-v3.webp" alt="Languages: Python, Rust, Go, JavaScript, C++, Dart, SQL. Frontend and mobile: HTML5, CSS3, React, Next.js, Tailwind CSS, Bootstrap, Flutter. Backend and data: Django, Node.js, MySQL, PostgreSQL, SQLite, WordPress. Development: Git, GitHub Actions, Linux, cPanel, PWA, VS Code." width="100%" />
+
+<details>
+<summary>Skills as text</summary>
+
+- **Languages:** Python · Rust · Go · JavaScript · C++ · Dart · SQL
+- **Frontend and mobile:** HTML5 · CSS3 · React · Next.js · Tailwind CSS · Bootstrap · Flutter
+- **Backend and data:** Django · Node.js · MySQL · PostgreSQL · SQLite · WordPress
+- **Development:** Git · GitHub Actions · Linux · cPanel · PWA · VS Code
+
+</details>
 
 ## Open learning repositories
 
@@ -121,5 +85,5 @@ A selection of educational exercises and practice code — not a list of finishe
 
 ## Let's connect
 
-Explore my [personal portfolio](https://shayan-02.github.io/) or connect with me on [LinkedIn](https://www.linkedin.com/in/shahbazea/) for conversations about software development, project-based education and professional collaboration.
+Explore my [interactive 3D portfolio](https://shayan-02.github.io/) or connect with me on [LinkedIn](https://www.linkedin.com/in/shahbazea/) for conversations about software development, project-based education and professional collaboration.
 
