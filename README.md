@@ -8,7 +8,7 @@ M.Sc. in Computer Engineering — Software
 I build practical software, develop fast and accessible web experiences, and help the next generation of developers learn by building real projects.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20my%20website-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://shayan-02.github.io/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shayan-shahbazi02/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Let's%20connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/shahbazea/)
 [![WakaTime](https://wakatime.com/badge/user/7a0e321c-6a7c-4913-9ddf-62794236e31f.svg)](https://wakatime.com/@7a0e321c-6a7c-4913-9ddf-62794236e31f)
 
 </div>
@@ -92,7 +92,7 @@ I'm a software engineer and programming instructor at **Ayandeh Bartar Training 
 Whether you're interested in software development, educational projects, or professional collaboration, feel free to connect.
 
 - [Personal portfolio](https://shayan-02.github.io/)
-- [LinkedIn](https://www.linkedin.com/in/shayan-shahbazi02/)
+- [LinkedIn](https://www.linkedin.com/in/shahbazea/)
 - [GitHub repositories](https://github.com/Shayan-02?tab=repositories)
 
 <div align="center">
