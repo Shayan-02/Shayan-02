@@ -1,20 +1,26 @@
 <div align="center">
   <a href="https://shayan-02.github.io/">
-    <img src="./assets/signal-banner.webp" width="100%" alt="Shayan Shahbazi — Software engineer and programming instructor. M.Sc. Computer Engineering." />
+    <img src="./assets/foundry-banner.webp" width="100%" alt="Shayan Shahbazi — software engineer, programming instructor, IT manager and network operations. M.Sc. Computer Engineering." />
   </a>
 
   [**Portfolio ↗**](https://shayan-02.github.io/) &nbsp; · &nbsp; [**پرتفولیو فارسی ↗**](https://shayan-02.github.io/fa/) &nbsp; · &nbsp; [**LinkedIn ↗**](https://www.linkedin.com/in/shahbazea/) &nbsp; · &nbsp; [**Telegram · @shahbazea ↗**](https://t.me/shahbazea)
 </div>
 
-## Engineering × Education
+## Engineering · Education · Infrastructure
 
-I am a **software engineer, full-stack developer and programming instructor**, with an M.Sc. in Computer Engineering — Software. I teach programming and web development at Ayandeh Bartar Training Institute, Tehran.
+I am a **software engineer, full-stack developer, programming instructor and IT manager**, with an M.Sc. in Computer Engineering — Software. At Ayandeh Bartar Training Institute in Tehran, I teach programming and web development, manage IT, and support the institute’s network operations.
 
-I enjoy building systems, exploring languages and sharing the logic behind the code through practical, project-based education.
+I enjoy building maintainable systems, making technical ideas teachable, and keeping the technology that supports learning connected.
+
+**[Step inside my interactive 3D engineering workshop →](https://shayan-02.github.io/)** — explore the learning desk, interactive skill bench, network demonstration, activity console and code archive.
+
+- **Software engineering:** full-stack web development and programming.
+- **Education:** practical, project-based programming and website design.
+- **Infrastructure:** IT management, network operations and computer systems.
 
 ## Technical toolkit
 
-<img src="./assets/signal-toolkit.webp" width="100%" alt="Languages: Python, Rust, Go, JavaScript, C++, Dart, SQL. Frontend and mobile: HTML5, CSS3, React, Next.js, Tailwind CSS, Bootstrap, Flutter. Backend and databases: Django, Node.js, MySQL, PostgreSQL, SQLite, WordPress. Engineering: Git, GitHub Actions, Linux, cPanel, PWA, VS Code." />
+<img src="./assets/foundry-toolkit.webp" width="100%" alt="Languages: Python, Rust, Go, JavaScript, C++, Dart, SQL. Frontend and mobile: HTML5, CSS3, React, Next.js, Tailwind CSS, Bootstrap, Flutter. Backend and databases: Django, Node.js, MySQL, PostgreSQL, SQLite, WordPress. Infrastructure: Network+, Git, GitHub Actions, Linux, cPanel, PWA, VS Code." />
 
 <details>
 <summary>Explore technologies as text</summary>
@@ -22,13 +28,13 @@ I enjoy building systems, exploring languages and sharing the logic behind the c
 - **Programming:** Python · Rust · Go · JavaScript · C++ · Dart · SQL
 - **Frontend & mobile:** HTML5 · CSS3 · React · Next.js · Tailwind CSS · Bootstrap · Flutter
 - **Backend & databases:** Django · Node.js · MySQL · PostgreSQL · SQLite · WordPress
-- **Engineering:** Git · GitHub Actions · Linux · cPanel · PWA · VS Code
+- **Infrastructure and tooling:** Network+ · Git · GitHub Actions · Linux · cPanel · PWA · VS Code
 
 </details>
 
 ## Activity dashboard
 
-Previously public GitHub contribution and repository aggregates, republished with the profile owner’s approval. The dates are displayed on the cards. [Original public report archive](https://github.com/Shayan-02/Shayan-02/tree/788ebed4918b6455db09c584abe300c2114af611/assets). No private repository names or contents are included.
+Previously public GitHub contribution and repository aggregates, republished with the profile owner’s approval. The dates are displayed on the charts. [Original public report archive](https://github.com/Shayan-02/Shayan-02/tree/788ebed4918b6455db09c584abe300c2114af611/assets). No private repository names or contents are included.
 
 <img src="./assets/github-stats.svg" width="100%" alt="GitHub overview with total repositories, stars, followers, commits, pull requests and issues." />
 <img src="./assets/github-activity.svg" width="100%" alt="Contribution activity by commits, pull requests, issues and reviews." />
@@ -42,7 +48,7 @@ Previously public GitHub contribution and repository aggregates, republished wit
 
 ### WakaTime · Development activity
 
-The latest available saved report is shown below. WakaTime time can include browser and other tracked activity; it is not a measure of coding proficiency. The report date is shown on each card. 
+The latest available saved report is shown below. WakaTime time can include browser and other tracked activity; it is not a measure of coding proficiency. The report date is shown on each chart. 
 
 <img src="./assets/wakatime-langs.svg" width="100%" alt="WakaTime time by language, including Other." />
 <img src="./assets/wakatime-editors.svg" width="100%" alt="WakaTime time by editor and tracked application." />
