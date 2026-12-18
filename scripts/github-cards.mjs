@@ -1,5 +1,6 @@
 import fs from "fs";
 import path from "path";
+import { renderOverview, renderDistribution } from "./signal-report.mjs";
 
 // Outputs
 const OUT_DIR = "assets";
@@ -523,8 +524,8 @@ function makeActivityRows({ commits, prs, issues, reviews, contribTotal }) {
 async function main() {
   const d = await fetchData();
 
-  const updated = "Updated hourly";
-  const subtitleRange = "All-time (since 2021) • Includes private repositories";
+  const updated = "Report saved: " + new Date().toISOString().slice(0, 10);
+  const subtitleRange = "Since 2021 • Includes private totals";
 
   const topActivity = pickTopActivity(d);
 
@@ -547,8 +548,8 @@ async function main() {
     { label: "Issues (since 2021)", value: fmtNumber(d.issues) },
   ];
 
-  const statsSvg = renderGridStatsCard({
-    title: "📊 GitHub • Stats",
+  const statsSvg = renderOverview({
+    title: "GitHub • Overview",
     subtitleLeft: `${updated} • ${subtitleRange}`,
     totalText: `Total: ${fmtNumber(d.contribTotal)} contributions`,
     topText: `Top: ${topActivity}`,
@@ -558,8 +559,8 @@ async function main() {
 
   // Card 2: Activity bars
   const activityRows = makeActivityRows(d);
-  const activitySvg = renderBarsCard({
-    title: "📈 GitHub • Activity",
+  const activitySvg = renderDistribution({
+    title: "GitHub • Activity",
     subtitleLeft: `${updated} • ${subtitleRange}`,
     totalText: `Total: ${fmtNumber(d.contribTotal)} contributions`,
     topText: `Top: ${topActivity}`,
@@ -571,9 +572,9 @@ async function main() {
     ? `${d.langRows[0].name} (${d.langRows[0].percent.toFixed(2)}%)`
     : "—";
 
-  const langsSvg = renderBarsCard({
-    title: "💻 GitHub • Languages",
-    subtitleLeft: `${updated} • Based on repository size (public + private)`,
+  const langsSvg = renderDistribution({
+    title: "GitHub • Languages",
+    subtitleLeft: `${updated} • Repository volume • Public + private`,
     totalText: `Total: ${fmtNumber(d.langRows.length)} langs`,
     topText: `Top: ${topLang}`,
     rows: d.langRows,
@@ -593,3 +594,4 @@ main().catch((e) => {
   console.error(e);
   process.exit(1);
 });
+

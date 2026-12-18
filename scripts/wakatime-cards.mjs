@@ -1,6 +1,7 @@
 import fs from "fs";
 import path from "path";
 import axios from "axios";
+import { renderDistribution } from "./signal-report.mjs";
 
 const OUT_DIR = "assets";
 const OUT_LANGS = path.join(OUT_DIR, "wakatime-langs.svg");
@@ -213,7 +214,7 @@ async function main() {
   const editorRows = toRows(editors, 10);
   const osRows = toRows(operatingSystems, 10);
 
-  const langsSvg = renderSvg({
+  const langsSvg = renderDistribution({
     icon: "💻",
     title: "WakaTime • Languages",
     totalText,
@@ -221,7 +222,7 @@ async function main() {
     rows: langRows,
   });
 
-  const editorsSvg = renderSvg({
+  const editorsSvg = renderDistribution({
     icon: "🛠️",
     title: "WakaTime • Editors",
     totalText,
@@ -229,7 +230,7 @@ async function main() {
     rows: editorRows,
   });
 
-  const osSvg = renderSvg({
+  const osSvg = renderDistribution({
     icon: "🖥️",
     title: "WakaTime • OS",
     totalText,
@@ -251,3 +252,4 @@ main().catch((e) => {
   console.error(e?.response?.data || e);
   process.exit(1);
 });
+
